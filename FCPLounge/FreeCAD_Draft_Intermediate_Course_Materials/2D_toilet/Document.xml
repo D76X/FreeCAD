@@ -1,0 +1,1002 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!--
+ FreeCAD Document, see https://www.freecad.org for more information...
+-->
+<Document SchemaVersion="4" ProgramVersion="1.1R20260414 (Git shallow)" FileVersion="1" StringHasher="1">
+    <StringHasher saveall="0" threshold="0" count="0"></StringHasher>
+    <Properties Count="17" TransientCount="3">
+        <_Property name="FileName" type="App::PropertyString" status="50331649"/>
+        <_Property name="Tip" type="App::PropertyLink" status="33554433"/>
+        <_Property name="TransientDir" type="App::PropertyString" status="50331649"/>
+        <Property name="Comment" type="App::PropertyString">
+            <String value=""/>
+        </Property>
+        <Property name="Company" type="App::PropertyString">
+            <String value=""/>
+        </Property>
+        <Property name="CreatedBy" type="App::PropertyString">
+            <String value=""/>
+        </Property>
+        <Property name="CreationDate" type="App::PropertyString" status="16777217">
+            <String value="2025-12-06T10:48:47+01:00"/>
+        </Property>
+        <Property name="Id" type="App::PropertyString">
+            <String value=""/>
+        </Property>
+        <Property name="Label" type="App::PropertyString" status="16777217">
+            <String value="2D_toilet"/>
+        </Property>
+        <Property name="LastModifiedBy" type="App::PropertyString">
+            <String value=""/>
+        </Property>
+        <Property name="LastModifiedDate" type="App::PropertyString" status="16777217">
+            <String value="2026-04-20T18:20:26+02:00"/>
+        </Property>
+        <Property name="License" type="App::PropertyString" status="1">
+            <String value="All rights reserved"/>
+        </Property>
+        <Property name="LicenseURL" type="App::PropertyString" status="1">
+            <String value="https://en.wikipedia.org/wiki/All_rights_reserved"/>
+        </Property>
+        <Property name="Material" type="App::PropertyMap" status="1">
+            <Map count="0">
+            </Map>
+        </Property>
+        <Property name="Meta" type="App::PropertyMap" status="1">
+            <Map count="0">
+            </Map>
+        </Property>
+        <Property name="ShowHidden" type="App::PropertyBool" status="1">
+            <Bool value="false"/>
+        </Property>
+        <Property name="TipName" type="App::PropertyString" status="83886080">
+            <String value=""/>
+        </Property>
+        <Property name="Uid" type="App::PropertyUUID" status="16777217">
+            <Uuid value="3986e430-dba5-401f-9d42-bf8277da4c64"/>
+        </Property>
+        <Property name="UnitSystem" type="App::PropertyEnumeration" status="1">
+            <Integer value="0" CustomEnum="true"/>
+            <CustomEnumList count="10">
+                <Enum value="Standard (mm, kg, s, °)"/>
+                <Enum value="MKS (m, kg, s, °)"/>
+                <Enum value="US customary (in, lb)"/>
+                <Enum value="Imperial decimal (in, lb)"/>
+                <Enum value="Building Euro (cm, m², m³)"/>
+                <Enum value="Building US (ft-in, sqft, cft)"/>
+                <Enum value="Metric small parts &amp; CNC (mm, mm/min)"/>
+                <Enum value="Imperial for Civil Eng (ft, lb, mph)"/>
+                <Enum value="FEM (mm, N, s)"/>
+                <Enum value="Meter decimal (m, m², m³)"/>
+            </CustomEnumList>
+        </Property>
+        <Property name="UseHasher" type="App::PropertyBool" status="67108865">
+            <Bool value="true"/>
+        </Property>
+    </Properties>
+    <Objects Count="11" Dependencies="1">
+        <ObjectDeps Name="Arc003" Count="0"/>
+        <ObjectDeps Name="Circle015" Count="0"/>
+        <ObjectDeps Name="Circle016" Count="0"/>
+        <ObjectDeps Name="Circle017" Count="0"/>
+        <ObjectDeps Name="Compound007" Count="9">
+            <Dep Name="Wire006"/>
+            <Dep Name="Arc003"/>
+            <Dep Name="Circle015"/>
+            <Dep Name="Circle016"/>
+            <Dep Name="Line101"/>
+            <Dep Name="Wire015"/>
+            <Dep Name="Wire016"/>
+            <Dep Name="Wire017"/>
+            <Dep Name="Circle017"/>
+        </ObjectDeps>
+        <ObjectDeps Name="Equipment007" Count="1">
+            <Dep Name="Compound007"/>
+        </ObjectDeps>
+        <ObjectDeps Name="Line101" Count="0"/>
+        <ObjectDeps Name="Wire006" Count="0"/>
+        <ObjectDeps Name="Wire015" Count="0"/>
+        <ObjectDeps Name="Wire016" Count="0"/>
+        <ObjectDeps Name="Wire017" Count="0"/>
+        <Object type="Part::Part2DObjectPython" name="Arc003" id="2428" />
+        <Object type="Part::Part2DObjectPython" name="Circle015" id="2429" />
+        <Object type="Part::Part2DObjectPython" name="Circle016" id="2430" />
+        <Object type="Part::Feature" name="Circle017" id="2431" />
+        <Object type="Part::Compound" name="Compound007" id="2432" />
+        <Object type="Part::FeaturePython" name="Equipment007" id="2433" />
+        <Object type="Part::Part2DObjectPython" name="Line101" id="2434" />
+        <Object type="Part::Feature" name="Wire006" id="2435" />
+        <Object type="Part::Part2DObjectPython" name="Wire015" id="2436" />
+        <Object type="Part::Feature" name="Wire016" id="2437" />
+        <Object type="Part::Feature" name="Wire017" id="2438" />
+    </Objects>
+    <ObjectData Count="11">
+        <Object name="Arc003" Extensions="True">
+            <Extensions Count="1">
+                <Extension type="Part::AttachExtension" name="AttachExtension">
+                </Extension>
+            </Extensions>
+            <Properties Count="20" TransientCount="1">
+                <_Property name="_ElementMapVersion" type="App::PropertyString" status="234881024"/>
+                <Property name="Area" type="App::PropertyArea" group="Draft" doc="The area of this object" attr="0" ro="0" hide="0" status="2097152">
+                    <Float value="0.0000000000000000"/>
+                </Property>
+                <Property name="AttacherEngine" type="App::PropertyEnumeration">
+                    <Integer value="1" CustomEnum="true"/>
+                    <CustomEnumList count="4">
+                        <Enum value="Engine 3D"/>
+                        <Enum value="Engine Plane"/>
+                        <Enum value="Engine Line"/>
+                        <Enum value="Engine Point"/>
+                    </CustomEnumList>
+                </Property>
+                <Property name="AttacherType" type="App::PropertyString" status="83886088">
+                    <String value="Attacher::AttachEnginePlane"/>
+                </Property>
+                <Property name="AttachmentOffset" type="App::PropertyPlacement" status="8">
+                    <PropertyPlacement Px="0.0000000000000000" Py="0.0000000000000000" Pz="0.0000000000000000" Q0="0.0000000000000000" Q1="0.0000000000000000" Q2="0.0000000000000000" Q3="1.0000000000000000" A="0.0000000000000000" Ox="0.0000000000000000" Oy="0.0000000000000000" Oz="1.0000000000000000"/>
+                </Property>
+                <Property name="AttachmentSupport" type="App::PropertyLinkSubList">
+                    <LinkSubList count="0">
+                    </LinkSubList>
+                </Property>
+                <Property name="ExpressionEngine" type="App::PropertyExpressionEngine" status="67108864">
+                    <ExpressionEngine count="0">
+                    </ExpressionEngine>
+                </Property>
+                <Property name="FirstAngle" type="App::PropertyAngle" group="Draft" doc="Start angle of the arc" attr="0" ro="0" hide="0" status="2097152">
+                    <Float value="0.0000000000000000"/>
+                </Property>
+                <Property name="Label" type="App::PropertyString" status="134217728">
+                    <String value="Arc003"/>
+                </Property>
+                <Property name="Label2" type="App::PropertyString" status="67108992">
+                    <String value=""/>
+                </Property>
+                <Property name="LastAngle" type="App::PropertyAngle" group="Draft" doc="End angle of the arc (for a full circle,                 give it same value as First Angle)" attr="0" ro="0" hide="0" status="2097152">
+                    <Float value="180.0000000000000000"/>
+                </Property>
+                <Property name="MakeFace" type="App::PropertyBool" group="Draft" doc="Create a face" attr="0" ro="0" hide="0" status="2097152">
+                    <Bool value="true"/>
+                </Property>
+                <Property name="MapMode" type="App::PropertyEnumeration">
+                    <Integer value="0"/>
+                </Property>
+                <Property name="MapPathParameter" type="App::PropertyFloat" status="8">
+                    <Float value="0.0000000000000000"/>
+                </Property>
+                <Property name="MapReversed" type="App::PropertyBool" status="8">
+                    <Bool value="false"/>
+                </Property>
+                <Property name="Placement" type="App::PropertyPlacement" status="8388608">
+                    <PropertyPlacement Px="-0.0000000000000110" Py="270.0000000000000000" Pz="0.0000000000000000" Q0="0.0000000000000000" Q1="0.0000000000000000" Q2="0.0000000000000000" Q3="1.0000000000000000" A="0.0000000000000000" Ox="0.0000000000000000" Oy="0.0000000000000000" Oz="1.0000000000000000"/>
+                </Property>
+                <Property name="Proxy" type="App::PropertyPythonObject">
+                    <Python value="IkNpcmNsZSI=" encoded="yes" module="draftobjects.circle" class="Circle"/>
+                </Property>
+                <Property name="Radius" type="App::PropertyLength" group="Draft" doc="Radius of the circle" attr="0" ro="0" hide="0" status="2097152">
+                    <Float value="180.0000000000000000"/>
+                </Property>
+                <Property name="Shape" type="Part::PropertyPartShape">
+                    <Part ElementMap="15.70200.5" file="Arc003.Shape.brp"/>
+                    <ElementMap/>
+                </Property>
+                <Property name="ShapeMaterial" type="Materials::PropertyMaterial">
+                    <PropertyMaterial uuid="7f9fd73b-50c9-41d8-b7b2-575a030c1eeb"/>
+                </Property>
+                <Property name="Visibility" type="App::PropertyBool" status="648">
+                    <Bool value="false"/>
+                </Property>
+            </Properties>
+        </Object>
+        <Object name="Circle015" Extensions="True">
+            <Extensions Count="1">
+                <Extension type="Part::AttachExtension" name="AttachExtension">
+                </Extension>
+            </Extensions>
+            <Properties Count="20" TransientCount="1">
+                <_Property name="_ElementMapVersion" type="App::PropertyString" status="234881024"/>
+                <Property name="Area" type="App::PropertyArea" group="Draft" doc="The area of this object" attr="0" ro="0" hide="0" status="2097152">
+                    <Float value="0.0000000000000000"/>
+                </Property>
+                <Property name="AttacherEngine" type="App::PropertyEnumeration">
+                    <Integer value="1" CustomEnum="true"/>
+                    <CustomEnumList count="4">
+                        <Enum value="Engine 3D"/>
+                        <Enum value="Engine Plane"/>
+                        <Enum value="Engine Line"/>
+                        <Enum value="Engine Point"/>
+                    </CustomEnumList>
+                </Property>
+                <Property name="AttacherType" type="App::PropertyString" status="83886088">
+                    <String value="Attacher::AttachEnginePlane"/>
+                </Property>
+                <Property name="AttachmentOffset" type="App::PropertyPlacement" status="8">
+                    <PropertyPlacement Px="0.0000000000000000" Py="0.0000000000000000" Pz="0.0000000000000000" Q0="0.0000000000000000" Q1="0.0000000000000000" Q2="0.0000000000000000" Q3="1.0000000000000000" A="0.0000000000000000" Ox="0.0000000000000000" Oy="0.0000000000000000" Oz="1.0000000000000000"/>
+                </Property>
+                <Property name="AttachmentSupport" type="App::PropertyLinkSubList">
+                    <LinkSubList count="0">
+                    </LinkSubList>
+                </Property>
+                <Property name="ExpressionEngine" type="App::PropertyExpressionEngine" status="67108864">
+                    <ExpressionEngine count="0">
+                    </ExpressionEngine>
+                </Property>
+                <Property name="FirstAngle" type="App::PropertyAngle" group="Draft" doc="Start angle of the arc" attr="0" ro="0" hide="0" status="2097152">
+                    <Float value="0.0000000000000000"/>
+                </Property>
+                <Property name="Label" type="App::PropertyString" status="134217728">
+                    <String value="Circle015"/>
+                </Property>
+                <Property name="Label2" type="App::PropertyString" status="67108992">
+                    <String value=""/>
+                </Property>
+                <Property name="LastAngle" type="App::PropertyAngle" group="Draft" doc="End angle of the arc (for a full circle,                 give it same value as First Angle)" attr="0" ro="0" hide="0" status="2097152">
+                    <Float value="180.0000000000000000"/>
+                </Property>
+                <Property name="MakeFace" type="App::PropertyBool" group="Draft" doc="Create a face" attr="0" ro="0" hide="0" status="2097152">
+                    <Bool value="true"/>
+                </Property>
+                <Property name="MapMode" type="App::PropertyEnumeration">
+                    <Integer value="0"/>
+                </Property>
+                <Property name="MapPathParameter" type="App::PropertyFloat" status="8">
+                    <Float value="0.0000000000000000"/>
+                </Property>
+                <Property name="MapReversed" type="App::PropertyBool" status="8">
+                    <Bool value="false"/>
+                </Property>
+                <Property name="Placement" type="App::PropertyPlacement" status="8388608">
+                    <PropertyPlacement Px="-0.0000000000000110" Py="270.0000000000000000" Pz="0.0000000000000000" Q0="0.0000000000000000" Q1="0.0000000000000000" Q2="0.0000000000000000" Q3="1.0000000000000000" A="0.0000000000000000" Ox="0.0000000000000000" Oy="0.0000000000000000" Oz="1.0000000000000000"/>
+                </Property>
+                <Property name="Proxy" type="App::PropertyPythonObject">
+                    <Python value="IkNpcmNsZSI=" encoded="yes" module="draftobjects.circle" class="Circle"/>
+                </Property>
+                <Property name="Radius" type="App::PropertyLength" group="Draft" doc="Radius of the circle" attr="0" ro="0" hide="0" status="2097152">
+                    <Float value="130.0000000000000000"/>
+                </Property>
+                <Property name="Shape" type="Part::PropertyPartShape">
+                    <Part ElementMap="15.70200.5" file="Circle015.Shape.brp"/>
+                    <ElementMap/>
+                </Property>
+                <Property name="ShapeMaterial" type="Materials::PropertyMaterial">
+                    <PropertyMaterial uuid="7f9fd73b-50c9-41d8-b7b2-575a030c1eeb"/>
+                </Property>
+                <Property name="Visibility" type="App::PropertyBool" status="648">
+                    <Bool value="false"/>
+                </Property>
+            </Properties>
+        </Object>
+        <Object name="Circle016" Extensions="True">
+            <Extensions Count="1">
+                <Extension type="Part::AttachExtension" name="AttachExtension">
+                </Extension>
+            </Extensions>
+            <Properties Count="20" TransientCount="1">
+                <_Property name="_ElementMapVersion" type="App::PropertyString" status="234881024"/>
+                <Property name="Area" type="App::PropertyArea" group="Draft" doc="The area of this object" attr="0" ro="0" hide="0" status="2097152">
+                    <Float value="0.0000000000000000"/>
+                </Property>
+                <Property name="AttacherEngine" type="App::PropertyEnumeration">
+                    <Integer value="1" CustomEnum="true"/>
+                    <CustomEnumList count="4">
+                        <Enum value="Engine 3D"/>
+                        <Enum value="Engine Plane"/>
+                        <Enum value="Engine Line"/>
+                        <Enum value="Engine Point"/>
+                    </CustomEnumList>
+                </Property>
+                <Property name="AttacherType" type="App::PropertyString" status="83886088">
+                    <String value="Attacher::AttachEnginePlane"/>
+                </Property>
+                <Property name="AttachmentOffset" type="App::PropertyPlacement" status="8">
+                    <PropertyPlacement Px="0.0000000000000000" Py="0.0000000000000000" Pz="0.0000000000000000" Q0="0.0000000000000000" Q1="0.0000000000000000" Q2="0.0000000000000000" Q3="1.0000000000000000" A="0.0000000000000000" Ox="0.0000000000000000" Oy="0.0000000000000000" Oz="1.0000000000000000"/>
+                </Property>
+                <Property name="AttachmentSupport" type="App::PropertyLinkSubList">
+                    <LinkSubList count="0">
+                    </LinkSubList>
+                </Property>
+                <Property name="ExpressionEngine" type="App::PropertyExpressionEngine" status="67108864">
+                    <ExpressionEngine count="0">
+                    </ExpressionEngine>
+                </Property>
+                <Property name="FirstAngle" type="App::PropertyAngle" group="Draft" doc="Start angle of the arc" attr="0" ro="0" hide="0" status="2097152">
+                    <Float value="0.0000000000000000"/>
+                </Property>
+                <Property name="Label" type="App::PropertyString" status="134217728">
+                    <String value="Circle016"/>
+                </Property>
+                <Property name="Label2" type="App::PropertyString" status="67108992">
+                    <String value=""/>
+                </Property>
+                <Property name="LastAngle" type="App::PropertyAngle" group="Draft" doc="End angle of the arc (for a full circle,                 give it same value as First Angle)" attr="0" ro="0" hide="0" status="2097152">
+                    <Float value="0.0000000000000000"/>
+                </Property>
+                <Property name="MakeFace" type="App::PropertyBool" group="Draft" doc="Create a face" attr="0" ro="0" hide="0" status="2097152">
+                    <Bool value="false"/>
+                </Property>
+                <Property name="MapMode" type="App::PropertyEnumeration">
+                    <Integer value="0"/>
+                </Property>
+                <Property name="MapPathParameter" type="App::PropertyFloat" status="8">
+                    <Float value="0.0000000000000000"/>
+                </Property>
+                <Property name="MapReversed" type="App::PropertyBool" status="8">
+                    <Bool value="false"/>
+                </Property>
+                <Property name="Placement" type="App::PropertyPlacement" status="8388608">
+                    <PropertyPlacement Px="-100.0000000000000000" Py="50.0000000000000000" Pz="0.0000000000000000" Q0="0.0000000000000000" Q1="0.0000000000000000" Q2="0.0000000000000000" Q3="1.0000000000000000" A="0.0000000000000000" Ox="0.0000000000000000" Oy="0.0000000000000000" Oz="1.0000000000000000"/>
+                </Property>
+                <Property name="Proxy" type="App::PropertyPythonObject">
+                    <Python value="IkNpcmNsZSI=" encoded="yes" module="draftobjects.circle" class="Circle"/>
+                </Property>
+                <Property name="Radius" type="App::PropertyLength" group="Draft" doc="Radius of the circle" attr="0" ro="0" hide="0" status="2097152">
+                    <Float value="10.0000000000000000"/>
+                </Property>
+                <Property name="Shape" type="Part::PropertyPartShape">
+                    <Part ElementMap="15.70200.5" file="Circle016.Shape.brp"/>
+                    <ElementMap/>
+                </Property>
+                <Property name="ShapeMaterial" type="Materials::PropertyMaterial">
+                    <PropertyMaterial uuid="7f9fd73b-50c9-41d8-b7b2-575a030c1eeb"/>
+                </Property>
+                <Property name="Visibility" type="App::PropertyBool" status="648">
+                    <Bool value="false"/>
+                </Property>
+            </Properties>
+        </Object>
+        <Object name="Circle017">
+            <Properties Count="7" TransientCount="1">
+                <_Property name="_ElementMapVersion" type="App::PropertyString" status="234881024"/>
+                <Property name="ExpressionEngine" type="App::PropertyExpressionEngine" status="67108864">
+                    <ExpressionEngine count="0">
+                    </ExpressionEngine>
+                </Property>
+                <Property name="Label" type="App::PropertyString" status="134217728">
+                    <String value="Circle017"/>
+                </Property>
+                <Property name="Label2" type="App::PropertyString" status="67108992">
+                    <String value=""/>
+                </Property>
+                <Property name="Placement" type="App::PropertyPlacement" status="8388608">
+                    <PropertyPlacement Px="0.0000000000000000" Py="0.0000000000000000" Pz="0.0000000000000000" Q0="0.0000000000000000" Q1="0.0000000000000000" Q2="0.0000000000000000" Q3="1.0000000000000000" A="0.0000000000000000" Ox="0.0000000000000000" Oy="0.0000000000000000" Oz="1.0000000000000000"/>
+                </Property>
+                <Property name="Shape" type="Part::PropertyPartShape">
+                    <Part ElementMap="15.70200.5" file="Circle017.Shape.brp"/>
+                    <ElementMap/>
+                </Property>
+                <Property name="ShapeMaterial" type="Materials::PropertyMaterial">
+                    <PropertyMaterial uuid="7f9fd73b-50c9-41d8-b7b2-575a030c1eeb"/>
+                </Property>
+                <Property name="Visibility" type="App::PropertyBool" status="648">
+                    <Bool value="false"/>
+                </Property>
+            </Properties>
+        </Object>
+        <Object name="Compound007">
+            <Properties Count="8" TransientCount="1">
+                <_Property name="_ElementMapVersion" type="App::PropertyString" status="234881024"/>
+                <Property name="ExpressionEngine" type="App::PropertyExpressionEngine" status="67108864">
+                    <ExpressionEngine count="0">
+                    </ExpressionEngine>
+                </Property>
+                <Property name="Label" type="App::PropertyString" status="134217728">
+                    <String value="Compound007"/>
+                </Property>
+                <Property name="Label2" type="App::PropertyString" status="67108992">
+                    <String value=""/>
+                </Property>
+                <Property name="Links" type="App::PropertyLinkList">
+                    <LinkList count="9">
+                        <Link value="Wire006"/>
+                        <Link value="Arc003"/>
+                        <Link value="Circle015"/>
+                        <Link value="Circle016"/>
+                        <Link value="Line101"/>
+                        <Link value="Wire015"/>
+                        <Link value="Wire016"/>
+                        <Link value="Wire017"/>
+                        <Link value="Circle017"/>
+                    </LinkList>
+                </Property>
+                <Property name="Placement" type="App::PropertyPlacement" status="8388608">
+                    <PropertyPlacement Px="0.0000000000000000" Py="0.0000000000000000" Pz="0.0000000000000000" Q0="0.0000000000000000" Q1="0.0000000000000000" Q2="0.0000000000000000" Q3="1.0000000000000000" A="0.0000000000000000" Ox="0.0000000000000000" Oy="0.0000000000000000" Oz="1.0000000000000000"/>
+                </Property>
+                <Property name="Shape" type="Part::PropertyPartShape">
+                    <Part HasherIndex="0" ElementMap="15.70200.5" file="Compound007.Shape.brp"/>
+                    <ElementMap new="1" count="1"><Element key="Dummy" value="Dummy"/></ElementMap>
+                    <ElementMap2 file="Compound007.Shape.Map.txt"/>
+                </Property>
+                <Property name="ShapeMaterial" type="Materials::PropertyMaterial">
+                    <PropertyMaterial uuid="7f9fd73b-50c9-41d8-b7b2-575a030c1eeb"/>
+                </Property>
+                <Property name="Visibility" type="App::PropertyBool" status="648">
+                    <Bool value="false"/>
+                </Property>
+            </Properties>
+        </Object>
+        <Object name="Equipment007">
+            <Properties Count="33" TransientCount="1">
+                <_Property name="_ElementMapVersion" type="App::PropertyString" status="234881024"/>
+                <Property name="Additions" type="App::PropertyLinkList" group="Component" doc="Other shapes that are appended to this object" attr="0" ro="0" hide="0" status="2097408">
+                    <LinkList count="0">
+                    </LinkList>
+                </Property>
+                <Property name="Axis" type="App::PropertyLink" group="Component" doc="An optional axis or axis system on which this object should be duplicated" attr="0" ro="0" hide="0" status="2097408">
+                    <Link value=""/>
+                </Property>
+                <Property name="Base" type="App::PropertyLink" group="Component" doc="The base object this component is built upon" attr="0" ro="0" hide="0" status="2097408">
+                    <Link value="Compound007"/>
+                </Property>
+                <Property name="CloneOf" type="App::PropertyLink" group="Component" doc="The object this component is cloning" attr="0" ro="0" hide="0" status="2097408">
+                    <Link value=""/>
+                </Property>
+                <Property name="Description" type="App::PropertyString" group="IFC Attributes" doc="Description of IFC attributes are not yet implemented" attr="0" ro="0" hide="0" status="2097152">
+                    <String value="Wall Hung Toilet"/>
+                </Property>
+                <Property name="EquipmentPower" type="App::PropertyFloat" group="Equipment" doc="The electric power needed by this equipment in Watts" attr="0" ro="0" hide="0" status="2097408">
+                    <Float value="0.0000000000000000"/>
+                </Property>
+                <Property name="ExpressionEngine" type="App::PropertyExpressionEngine" status="67108864">
+                    <ExpressionEngine count="0">
+                    </ExpressionEngine>
+                </Property>
+                <Property name="GlobalId" type="App::PropertyString" group="IFC Attributes" doc="Description of IFC attributes are not yet implemented" attr="0" ro="0" hide="0" status="2097152">
+                    <String value=""/>
+                </Property>
+                <Property name="HiRes" type="App::PropertyLink" group="Component" doc="An optional higher-resolution mesh or shape for this object" attr="0" ro="0" hide="0" status="2097408">
+                    <Link value=""/>
+                </Property>
+                <Property name="HorizontalArea" type="App::PropertyArea" group="Component" doc="The area of the projection of this object onto the XY plane" attr="0" ro="0" hide="0" status="2097416">
+                    <Float value="0.0000000000000000"/>
+                </Property>
+                <Property name="IfcData" type="App::PropertyMap" group="IFC" doc="IFC data" attr="0" ro="0" hide="0" status="2097408">
+                    <Map count="2">
+                        <Item key="attributes" value="{&quot;GlobalId&quot;: {&quot;name&quot;: &quot;GlobalId&quot;, &quot;type&quot;: &quot;IfcGloballyUniqueId&quot;, &quot;is_enum&quot;: false, &quot;enum_values&quot;: []}, &quot;Description&quot;: {&quot;name&quot;: &quot;Description&quot;, &quot;type&quot;: &quot;IfcText&quot;, &quot;is_enum&quot;: false, &quot;enum_values&quot;: [], &quot;value&quot;: &quot;Wall Hung Toilet&quot;}, &quot;ObjectType&quot;: {&quot;name&quot;: &quot;ObjectType&quot;, &quot;type&quot;: &quot;IfcLabel&quot;, &quot;is_enum&quot;: false, &quot;enum_values&quot;: []}, &quot;Tag&quot;: {&quot;name&quot;: &quot;Tag&quot;, &quot;type&quot;: &quot;IfcIdentifier&quot;, &quot;is_enum&quot;: false, &quot;enum_values&quot;: []}, &quot;PredefinedType&quot;: {&quot;name&quot;: &quot;PredefinedType&quot;, &quot;type&quot;: &quot;IfcSanitaryTerminalTypeEnum&quot;, &quot;is_enum&quot;: true, &quot;enum_values&quot;: [&quot;BATH&quot;, &quot;BIDET&quot;, &quot;CISTERN&quot;, &quot;SHOWER&quot;, &quot;SINK&quot;, &quot;SANITARYFOUNTAIN&quot;, &quot;TOILETPAN&quot;, &quot;URINAL&quot;, &quot;WASHHANDBASIN&quot;, &quot;WCSEAT&quot;, &quot;USERDEFINED&quot;, &quot;NOTDEFINED&quot;], &quot;value&quot;: &quot;TOILETPAN&quot;}}"/>
+                        <Item key="complex_attributes" value="{&quot;OwnerHistory&quot;: {}, &quot;IsNestedBy&quot;: {}, &quot;IsDecomposedBy&quot;: {}, &quot;IsDefinedBy&quot;: {}, &quot;ObjectPlacement&quot;: {}, &quot;Representation&quot;: {}}"/>
+                    </Map>
+                </Property>
+                <Property name="IfcProperties" type="App::PropertyMap" group="IFC" doc="IFC properties of this object" attr="0" ro="0" hide="0" status="2097408">
+                    <Map count="0">
+                    </Map>
+                </Property>
+                <Property name="IfcType" type="App::PropertyEnumeration" group="IFC" doc="The type of this object" attr="0" ro="0" hide="0" status="2097408">
+                    <Integer value="114" CustomEnum="true"/>
+                    <CustomEnumList count="172">
+                        <Enum value="Actuator"/>
+                        <Enum value="Air Terminal"/>
+                        <Enum value="Air Terminal Box"/>
+                        <Enum value="Air To Air Heat Recovery"/>
+                        <Enum value="Alarm"/>
+                        <Enum value="Annotation"/>
+                        <Enum value="Audio Visual Appliance"/>
+                        <Enum value="Beam"/>
+                        <Enum value="Beam Standard Case"/>
+                        <Enum value="Boiler"/>
+                        <Enum value="Building"/>
+                        <Enum value="Building Element"/>
+                        <Enum value="Building Element Part"/>
+                        <Enum value="Building Element Proxy"/>
+                        <Enum value="Building Storey"/>
+                        <Enum value="Burner"/>
+                        <Enum value="Cable Carrier Fitting"/>
+                        <Enum value="Cable Carrier Segment"/>
+                        <Enum value="Cable Fitting"/>
+                        <Enum value="Cable Segment"/>
+                        <Enum value="Chiller"/>
+                        <Enum value="Chimney"/>
+                        <Enum value="Civil Element"/>
+                        <Enum value="Coil"/>
+                        <Enum value="Column"/>
+                        <Enum value="Column Standard Case"/>
+                        <Enum value="Communications Appliance"/>
+                        <Enum value="Compressor"/>
+                        <Enum value="Condenser"/>
+                        <Enum value="Controller"/>
+                        <Enum value="Cooled Beam"/>
+                        <Enum value="Cooling Tower"/>
+                        <Enum value="Covering"/>
+                        <Enum value="Curtain Wall"/>
+                        <Enum value="Damper"/>
+                        <Enum value="Discrete Accessory"/>
+                        <Enum value="Distribution Chamber Element"/>
+                        <Enum value="Distribution Control Element"/>
+                        <Enum value="Distribution Element"/>
+                        <Enum value="Distribution Flow Element"/>
+                        <Enum value="Distribution Port"/>
+                        <Enum value="Door"/>
+                        <Enum value="Door Standard Case"/>
+                        <Enum value="Duct Fitting"/>
+                        <Enum value="Duct Segment"/>
+                        <Enum value="Duct Silencer"/>
+                        <Enum value="Electric Appliance"/>
+                        <Enum value="Electric Distribution Board"/>
+                        <Enum value="Electric Flow Storage Device"/>
+                        <Enum value="Electric Generator"/>
+                        <Enum value="Electric Motor"/>
+                        <Enum value="Electric Time Control"/>
+                        <Enum value="Element"/>
+                        <Enum value="Element Assembly"/>
+                        <Enum value="Element Component"/>
+                        <Enum value="Energy Conversion Device"/>
+                        <Enum value="Engine"/>
+                        <Enum value="Evaporative Cooler"/>
+                        <Enum value="Evaporator"/>
+                        <Enum value="External Spatial Element"/>
+                        <Enum value="External Spatial Structure Element"/>
+                        <Enum value="Fan"/>
+                        <Enum value="Fastener"/>
+                        <Enum value="Feature Element"/>
+                        <Enum value="Feature Element Addition"/>
+                        <Enum value="Feature Element Subtraction"/>
+                        <Enum value="Filter"/>
+                        <Enum value="Fire Suppression Terminal"/>
+                        <Enum value="Flow Controller"/>
+                        <Enum value="Flow Fitting"/>
+                        <Enum value="Flow Instrument"/>
+                        <Enum value="Flow Meter"/>
+                        <Enum value="Flow Moving Device"/>
+                        <Enum value="Flow Segment"/>
+                        <Enum value="Flow Storage Device"/>
+                        <Enum value="Flow Terminal"/>
+                        <Enum value="Flow Treatment Device"/>
+                        <Enum value="Footing"/>
+                        <Enum value="Furnishing Element"/>
+                        <Enum value="Furniture"/>
+                        <Enum value="Geographic Element"/>
+                        <Enum value="Grid"/>
+                        <Enum value="Heat Exchanger"/>
+                        <Enum value="Humidifier"/>
+                        <Enum value="Interceptor"/>
+                        <Enum value="Junction Box"/>
+                        <Enum value="Lamp"/>
+                        <Enum value="Light Fixture"/>
+                        <Enum value="Mechanical Fastener"/>
+                        <Enum value="Medical Device"/>
+                        <Enum value="Member"/>
+                        <Enum value="Member Standard Case"/>
+                        <Enum value="Motor Connection"/>
+                        <Enum value="Opening Element"/>
+                        <Enum value="Opening Standard Case"/>
+                        <Enum value="Outlet"/>
+                        <Enum value="Pile"/>
+                        <Enum value="Pipe Fitting"/>
+                        <Enum value="Pipe Segment"/>
+                        <Enum value="Plate"/>
+                        <Enum value="Plate Standard Case"/>
+                        <Enum value="Port"/>
+                        <Enum value="Projection Element"/>
+                        <Enum value="Protective Device"/>
+                        <Enum value="Protective Device Tripping Unit"/>
+                        <Enum value="Proxy"/>
+                        <Enum value="Pump"/>
+                        <Enum value="Railing"/>
+                        <Enum value="Ramp"/>
+                        <Enum value="Ramp Flight"/>
+                        <Enum value="Reinforcing Bar"/>
+                        <Enum value="Reinforcing Element"/>
+                        <Enum value="Reinforcing Mesh"/>
+                        <Enum value="Roof"/>
+                        <Enum value="Sanitary Terminal"/>
+                        <Enum value="Sensor"/>
+                        <Enum value="Shading Device"/>
+                        <Enum value="Site"/>
+                        <Enum value="Slab"/>
+                        <Enum value="Slab Elemented Case"/>
+                        <Enum value="Slab Standard Case"/>
+                        <Enum value="Solar Device"/>
+                        <Enum value="Space"/>
+                        <Enum value="Space Heater"/>
+                        <Enum value="Spatial Element"/>
+                        <Enum value="Spatial Structure Element"/>
+                        <Enum value="Spatial Zone"/>
+                        <Enum value="Stack Terminal"/>
+                        <Enum value="Stair"/>
+                        <Enum value="Stair Flight"/>
+                        <Enum value="Structural Action"/>
+                        <Enum value="Structural Activity"/>
+                        <Enum value="Structural Connection"/>
+                        <Enum value="Structural Curve Action"/>
+                        <Enum value="Structural Curve Connection"/>
+                        <Enum value="Structural Curve Member"/>
+                        <Enum value="Structural Curve Member Varying"/>
+                        <Enum value="Structural Curve Reaction"/>
+                        <Enum value="Structural Item"/>
+                        <Enum value="Structural Linear Action"/>
+                        <Enum value="Structural Member"/>
+                        <Enum value="Structural Planar Action"/>
+                        <Enum value="Structural Point Action"/>
+                        <Enum value="Structural Point Connection"/>
+                        <Enum value="Structural Point Reaction"/>
+                        <Enum value="Structural Reaction"/>
+                        <Enum value="Structural Surface Action"/>
+                        <Enum value="Structural Surface Connection"/>
+                        <Enum value="Structural Surface Member"/>
+                        <Enum value="Structural Surface Member Varying"/>
+                        <Enum value="Structural Surface Reaction"/>
+                        <Enum value="Surface Feature"/>
+                        <Enum value="Switching Device"/>
+                        <Enum value="System Furniture Element"/>
+                        <Enum value="Tank"/>
+                        <Enum value="Tendon"/>
+                        <Enum value="Tendon Anchor"/>
+                        <Enum value="Transformer"/>
+                        <Enum value="Transport Element"/>
+                        <Enum value="Tube Bundle"/>
+                        <Enum value="Unitary Control Element"/>
+                        <Enum value="Unitary Equipment"/>
+                        <Enum value="Valve"/>
+                        <Enum value="Vibration Isolator"/>
+                        <Enum value="Virtual Element"/>
+                        <Enum value="Voiding Feature"/>
+                        <Enum value="Wall"/>
+                        <Enum value="Wall Elemented Case"/>
+                        <Enum value="Wall Standard Case"/>
+                        <Enum value="Waste Terminal"/>
+                        <Enum value="Window"/>
+                        <Enum value="Window Standard Case"/>
+                    </CustomEnumList>
+                </Property>
+                <Property name="Label" type="App::PropertyString" status="134217728">
+                    <String value="Toilet"/>
+                </Property>
+                <Property name="Label2" type="App::PropertyString" status="67108992">
+                    <String value=""/>
+                </Property>
+                <Property name="Material" type="App::PropertyLink" group="Component" doc="A material for this object" attr="0" ro="0" hide="0" status="2097408">
+                    <Link value=""/>
+                </Property>
+                <Property name="Model" type="App::PropertyString" group="Equipment" doc="The model description of this equipment" attr="0" ro="0" hide="0" status="2097408">
+                    <String value=""/>
+                </Property>
+                <Property name="MoveBase" type="App::PropertyBool" group="Component" doc="Specifies if moving this object moves its base instead" attr="0" ro="0" hide="0" status="2097408">
+                    <Bool value="false"/>
+                </Property>
+                <Property name="MoveWithHost" type="App::PropertyBool" group="Component" doc="Specifies if this object must move together when its host is moved" attr="0" ro="0" hide="0" status="2097408">
+                    <Bool value="false"/>
+                </Property>
+                <Property name="ObjectType" type="App::PropertyString" group="IFC Attributes" doc="Description of IFC attributes are not yet implemented" attr="0" ro="0" hide="0" status="2097152">
+                    <String value=""/>
+                </Property>
+                <Property name="PerimeterLength" type="App::PropertyLength" group="Component" doc="The perimeter length of the horizontal area" attr="0" ro="0" hide="0" status="2097416">
+                    <Float value="0.0000000000000000"/>
+                </Property>
+                <Property name="Placement" type="App::PropertyPlacement" status="8388608">
+                    <PropertyPlacement Px="7850.0000000000000000" Py="900.0000000000000000" Pz="0.0000000000001653" Q0="0.0000000000000000" Q1="0.0000000000000000" Q2="0.7071067811865475" Q3="0.7071067811865476" A="1.5707963267948966" Ox="0.0000000000000000" Oy="0.0000000000000000" Oz="1.0000000000000000"/>
+                </Property>
+                <Property name="PredefinedType" type="App::PropertyEnumeration" group="IFC Attributes" doc="Description of IFC attributes are not yet implemented" attr="0" ro="0" hide="0" status="2097152">
+                    <Integer value="6" CustomEnum="true"/>
+                    <CustomEnumList count="12">
+                        <Enum value="BATH"/>
+                        <Enum value="BIDET"/>
+                        <Enum value="CISTERN"/>
+                        <Enum value="SHOWER"/>
+                        <Enum value="SINK"/>
+                        <Enum value="SANITARYFOUNTAIN"/>
+                        <Enum value="TOILETPAN"/>
+                        <Enum value="URINAL"/>
+                        <Enum value="WASHHANDBASIN"/>
+                        <Enum value="WCSEAT"/>
+                        <Enum value="USERDEFINED"/>
+                        <Enum value="NOTDEFINED"/>
+                    </CustomEnumList>
+                </Property>
+                <Property name="ProductURL" type="App::PropertyString" group="Equipment" doc="The URL of the product page of this equipment" attr="0" ro="0" hide="0" status="2097408">
+                    <String value=""/>
+                </Property>
+                <Property name="Proxy" type="App::PropertyPythonObject">
+                    <Python value="bnVsbA==" encoded="yes" module="ArchEquipment" class="_Equipment"/>
+                </Property>
+                <Property name="Shape" type="Part::PropertyPartShape">
+                    <Part HasherIndex="0" ElementMap="15.70200.5" file="Equipment007.Shape.brp"/>
+                    <ElementMap new="1" count="1"><Element key="Dummy" value="Dummy"/></ElementMap>
+                    <ElementMap2 file="Equipment007.Shape.Map.txt"/>
+                </Property>
+                <Property name="ShapeMaterial" type="Materials::PropertyMaterial">
+                    <PropertyMaterial uuid="7f9fd73b-50c9-41d8-b7b2-575a030c1eeb"/>
+                </Property>
+                <Property name="SnapPoints" type="App::PropertyVectorList" group="Equipment" doc="Additional snap points for this equipment" attr="0" ro="0" hide="0" status="2097408">
+                    <VectorList file="SnapPoints"/>
+                </Property>
+                <Property name="StandardCode" type="App::PropertyString" group="Component" doc="An optional standard (OmniClass, etc...) code for this component" attr="0" ro="0" hide="0" status="2097408">
+                    <String value=""/>
+                </Property>
+                <Property name="Subtractions" type="App::PropertyLinkList" group="Component" doc="Other shapes that are subtracted from this object" attr="0" ro="0" hide="0" status="2097408">
+                    <LinkList count="0">
+                    </LinkList>
+                </Property>
+                <Property name="Tag" type="App::PropertyString" group="IFC Attributes" doc="Description of IFC attributes are not yet implemented" attr="0" ro="0" hide="0" status="2097152">
+                    <String value=""/>
+                </Property>
+                <Property name="VerticalArea" type="App::PropertyArea" group="Component" doc="The area of all vertical faces of this object" attr="0" ro="0" hide="0" status="2097416">
+                    <Float value="0.0000000000000000"/>
+                </Property>
+                <Property name="Visibility" type="App::PropertyBool" status="648">
+                    <Bool value="true"/>
+                </Property>
+            </Properties>
+        </Object>
+        <Object name="Line101" Extensions="True">
+            <Extensions Count="1">
+                <Extension type="Part::AttachExtension" name="AttachExtension">
+                </Extension>
+            </Extensions>
+            <Properties Count="27" TransientCount="1">
+                <_Property name="_ElementMapVersion" type="App::PropertyString" status="234881024"/>
+                <Property name="Area" type="App::PropertyArea" group="Draft" doc="The area of this object" attr="0" ro="0" hide="0" status="2097152">
+                    <Float value="0.0000000000000000"/>
+                </Property>
+                <Property name="AttacherEngine" type="App::PropertyEnumeration">
+                    <Integer value="1" CustomEnum="true"/>
+                    <CustomEnumList count="4">
+                        <Enum value="Engine 3D"/>
+                        <Enum value="Engine Plane"/>
+                        <Enum value="Engine Line"/>
+                        <Enum value="Engine Point"/>
+                    </CustomEnumList>
+                </Property>
+                <Property name="AttacherType" type="App::PropertyString" status="83886088">
+                    <String value="Attacher::AttachEnginePlane"/>
+                </Property>
+                <Property name="AttachmentOffset" type="App::PropertyPlacement" status="8">
+                    <PropertyPlacement Px="0.0000000000000000" Py="0.0000000000000000" Pz="0.0000000000000000" Q0="0.0000000000000000" Q1="0.0000000000000000" Q2="0.0000000000000000" Q3="1.0000000000000000" A="0.0000000000000000" Ox="0.0000000000000000" Oy="0.0000000000000000" Oz="1.0000000000000000"/>
+                </Property>
+                <Property name="AttachmentSupport" type="App::PropertyLinkSubList">
+                    <LinkSubList count="0">
+                    </LinkSubList>
+                </Property>
+                <Property name="Base" type="App::PropertyLink" group="Draft" doc="The base object is the wire, it&apos;s formed from 2 objects" attr="0" ro="0" hide="0" status="2097152">
+                    <Link value=""/>
+                </Property>
+                <Property name="ChamferSize" type="App::PropertyLength" group="Draft" doc="Size of the chamfer to give to the corners" attr="0" ro="0" hide="0" status="2097152">
+                    <Float value="0.0000000000000000"/>
+                </Property>
+                <Property name="Closed" type="App::PropertyBool" group="Draft" doc="If the wire is closed or not" attr="0" ro="0" hide="0" status="2097152">
+                    <Bool value="false"/>
+                </Property>
+                <Property name="End" type="App::PropertyVectorDistance" group="Draft" doc="The end point of this line" attr="0" ro="0" hide="0" status="2097152">
+                    <PropertyVector valueX="-130.0000000000000000" valueY="195.0000000000000000" valueZ="0.0000000000000000"/>
+                </Property>
+                <Property name="ExpressionEngine" type="App::PropertyExpressionEngine" status="67108864">
+                    <ExpressionEngine count="0">
+                    </ExpressionEngine>
+                </Property>
+                <Property name="FilletRadius" type="App::PropertyLength" group="Draft" doc="Radius to use to fillet the corners" attr="0" ro="0" hide="0" status="2097152">
+                    <Float value="0.0000000000000000"/>
+                </Property>
+                <Property name="Label" type="App::PropertyString" status="134217728">
+                    <String value="Line102"/>
+                </Property>
+                <Property name="Label2" type="App::PropertyString" status="67108992">
+                    <String value=""/>
+                </Property>
+                <Property name="Length" type="App::PropertyLength" group="Draft" doc="The length of this line" attr="0" ro="0" hide="0" status="2097152">
+                    <Float value="75.0000000000000000"/>
+                </Property>
+                <Property name="MakeFace" type="App::PropertyBool" group="Draft" doc="Create a face if this object is closed" attr="0" ro="0" hide="0" status="2097152">
+                    <Bool value="true"/>
+                </Property>
+                <Property name="MapMode" type="App::PropertyEnumeration">
+                    <Integer value="0"/>
+                </Property>
+                <Property name="MapPathParameter" type="App::PropertyFloat" status="8">
+                    <Float value="0.0000000000000000"/>
+                </Property>
+                <Property name="MapReversed" type="App::PropertyBool" status="8">
+                    <Bool value="false"/>
+                </Property>
+                <Property name="Placement" type="App::PropertyPlacement" status="8388608">
+                    <PropertyPlacement Px="-130.0000000000000000" Py="270.0000000000000000" Pz="0.0000000000000000" Q0="0.0000000000000000" Q1="0.0000000000000000" Q2="0.0000000000000000" Q3="1.0000000000000000" A="0.0000000000000000" Ox="0.0000000000000000" Oy="0.0000000000000000" Oz="1.0000000000000000"/>
+                </Property>
+                <Property name="Points" type="App::PropertyVectorList" group="Draft" doc="The vertices of the wire" attr="0" ro="0" hide="0" status="2097152">
+                    <VectorList file="Points"/>
+                </Property>
+                <Property name="Proxy" type="App::PropertyPythonObject">
+                    <Python value="IldpcmUi" encoded="yes" module="draftobjects.wire" class="Wire"/>
+                </Property>
+                <Property name="Shape" type="Part::PropertyPartShape">
+                    <Part ElementMap="15.70200.5" file="Line101.Shape.brp"/>
+                    <ElementMap/>
+                </Property>
+                <Property name="ShapeMaterial" type="Materials::PropertyMaterial">
+                    <PropertyMaterial uuid="7f9fd73b-50c9-41d8-b7b2-575a030c1eeb"/>
+                </Property>
+                <Property name="Start" type="App::PropertyVectorDistance" group="Draft" doc="The start point of this line" attr="0" ro="0" hide="0" status="2097152">
+                    <PropertyVector valueX="-130.0000000000000000" valueY="270.0000000000000000" valueZ="0.0000000000000000"/>
+                </Property>
+                <Property name="Subdivisions" type="App::PropertyInteger" group="Draft" doc="The number of subdivisions of each edge" attr="0" ro="0" hide="0" status="2097152">
+                    <Integer value="0"/>
+                </Property>
+                <Property name="Tool" type="App::PropertyLink" group="Draft" doc="The tool object is the wire, it&apos;s formed from 2 objects" attr="0" ro="0" hide="0" status="2097152">
+                    <Link value=""/>
+                </Property>
+                <Property name="Visibility" type="App::PropertyBool" status="648">
+                    <Bool value="false"/>
+                </Property>
+            </Properties>
+        </Object>
+        <Object name="Wire006">
+            <Properties Count="7" TransientCount="1">
+                <_Property name="_ElementMapVersion" type="App::PropertyString" status="234881024"/>
+                <Property name="ExpressionEngine" type="App::PropertyExpressionEngine" status="67108864">
+                    <ExpressionEngine count="0">
+                    </ExpressionEngine>
+                </Property>
+                <Property name="Label" type="App::PropertyString" status="134217728">
+                    <String value="Wire006"/>
+                </Property>
+                <Property name="Label2" type="App::PropertyString" status="67108992">
+                    <String value=""/>
+                </Property>
+                <Property name="Placement" type="App::PropertyPlacement" status="8388608">
+                    <PropertyPlacement Px="0.0000000000000000" Py="0.0000000000000000" Pz="0.0000000000000000" Q0="0.0000000000000000" Q1="0.0000000000000000" Q2="0.0000000000000000" Q3="1.0000000000000000" A="0.0000000000000000" Ox="0.0000000000000000" Oy="0.0000000000000000" Oz="1.0000000000000000"/>
+                </Property>
+                <Property name="Shape" type="Part::PropertyPartShape">
+                    <Part ElementMap="15.70200.5" file="Wire006.Shape.brp"/>
+                    <ElementMap/>
+                </Property>
+                <Property name="ShapeMaterial" type="Materials::PropertyMaterial">
+                    <PropertyMaterial uuid="7f9fd73b-50c9-41d8-b7b2-575a030c1eeb"/>
+                </Property>
+                <Property name="Visibility" type="App::PropertyBool" status="648">
+                    <Bool value="false"/>
+                </Property>
+            </Properties>
+        </Object>
+        <Object name="Wire015" Extensions="True">
+            <Extensions Count="1">
+                <Extension type="Part::AttachExtension" name="AttachExtension">
+                </Extension>
+            </Extensions>
+            <Properties Count="27" TransientCount="1">
+                <_Property name="_ElementMapVersion" type="App::PropertyString" status="234881024"/>
+                <Property name="Area" type="App::PropertyArea" group="Draft" doc="The area of this object" attr="0" ro="0" hide="0" status="2097152">
+                    <Float value="0.0000000000000000"/>
+                </Property>
+                <Property name="AttacherEngine" type="App::PropertyEnumeration">
+                    <Integer value="1" CustomEnum="true"/>
+                    <CustomEnumList count="4">
+                        <Enum value="Engine 3D"/>
+                        <Enum value="Engine Plane"/>
+                        <Enum value="Engine Line"/>
+                        <Enum value="Engine Point"/>
+                    </CustomEnumList>
+                </Property>
+                <Property name="AttacherType" type="App::PropertyString" status="83886088">
+                    <String value="Attacher::AttachEnginePlane"/>
+                </Property>
+                <Property name="AttachmentOffset" type="App::PropertyPlacement" status="8">
+                    <PropertyPlacement Px="0.0000000000000000" Py="0.0000000000000000" Pz="0.0000000000000000" Q0="0.0000000000000000" Q1="0.0000000000000000" Q2="0.0000000000000000" Q3="1.0000000000000000" A="0.0000000000000000" Ox="0.0000000000000000" Oy="0.0000000000000000" Oz="1.0000000000000000"/>
+                </Property>
+                <Property name="AttachmentSupport" type="App::PropertyLinkSubList">
+                    <LinkSubList count="0">
+                    </LinkSubList>
+                </Property>
+                <Property name="Base" type="App::PropertyLink" group="Draft" doc="The base object is the wire, it&apos;s formed from 2 objects" attr="0" ro="0" hide="0" status="2097152">
+                    <Link value=""/>
+                </Property>
+                <Property name="ChamferSize" type="App::PropertyLength" group="Draft" doc="Size of the chamfer to give to the corners" attr="0" ro="0" hide="0" status="2097152">
+                    <Float value="0.0000000000000000"/>
+                </Property>
+                <Property name="Closed" type="App::PropertyBool" group="Draft" doc="If the wire is closed or not" attr="0" ro="0" hide="0" status="2097152">
+                    <Bool value="false"/>
+                </Property>
+                <Property name="End" type="App::PropertyVectorDistance" group="Draft" doc="The end point of this line" attr="0" ro="0" hide="0" status="2097152">
+                    <PropertyVector valueX="180.0000000000000000" valueY="270.0000000000000000" valueZ="0.0000000000000000"/>
+                </Property>
+                <Property name="ExpressionEngine" type="App::PropertyExpressionEngine" status="67108864">
+                    <ExpressionEngine count="0">
+                    </ExpressionEngine>
+                </Property>
+                <Property name="FilletRadius" type="App::PropertyLength" group="Draft" doc="Radius to use to fillet the corners" attr="0" ro="0" hide="0" status="2097152">
+                    <Float value="0.0000000000000000"/>
+                </Property>
+                <Property name="Label" type="App::PropertyString" status="134217728">
+                    <String value="Wire015"/>
+                </Property>
+                <Property name="Label2" type="App::PropertyString" status="67108992">
+                    <String value=""/>
+                </Property>
+                <Property name="Length" type="App::PropertyLength" group="Draft" doc="The length of this line" attr="0" ro="0" hide="0" status="2097152">
+                    <Float value="900.0000000000000000"/>
+                </Property>
+                <Property name="MakeFace" type="App::PropertyBool" group="Draft" doc="Create a face if this object is closed" attr="0" ro="0" hide="0" status="2097152">
+                    <Bool value="true"/>
+                </Property>
+                <Property name="MapMode" type="App::PropertyEnumeration">
+                    <Integer value="0"/>
+                </Property>
+                <Property name="MapPathParameter" type="App::PropertyFloat" status="8">
+                    <Float value="0.0000000000000000"/>
+                </Property>
+                <Property name="MapReversed" type="App::PropertyBool" status="8">
+                    <Bool value="false"/>
+                </Property>
+                <Property name="Placement" type="App::PropertyPlacement" status="8388608">
+                    <PropertyPlacement Px="-180.0000000000000000" Py="270.0000000000000000" Pz="0.0000000000000000" Q0="0.0000000000000000" Q1="0.0000000000000000" Q2="0.0000000000000000" Q3="1.0000000000000000" A="0.0000000000000000" Ox="0.0000000000000000" Oy="0.0000000000000000" Oz="1.0000000000000000"/>
+                </Property>
+                <Property name="Points" type="App::PropertyVectorList" group="Draft" doc="The vertices of the wire" attr="0" ro="0" hide="0" status="2097152">
+                    <VectorList file="Points1"/>
+                </Property>
+                <Property name="Proxy" type="App::PropertyPythonObject">
+                    <Python value="IldpcmUi" encoded="yes" module="draftobjects.wire" class="Wire"/>
+                </Property>
+                <Property name="Shape" type="Part::PropertyPartShape">
+                    <Part ElementMap="15.70200.5" file="Wire015.Shape.brp"/>
+                    <ElementMap/>
+                </Property>
+                <Property name="ShapeMaterial" type="Materials::PropertyMaterial">
+                    <PropertyMaterial uuid="7f9fd73b-50c9-41d8-b7b2-575a030c1eeb"/>
+                </Property>
+                <Property name="Start" type="App::PropertyVectorDistance" group="Draft" doc="The start point of this line" attr="0" ro="0" hide="0" status="2097152">
+                    <PropertyVector valueX="-180.0000000000000000" valueY="270.0000000000000000" valueZ="0.0000000000000000"/>
+                </Property>
+                <Property name="Subdivisions" type="App::PropertyInteger" group="Draft" doc="The number of subdivisions of each edge" attr="0" ro="0" hide="0" status="2097152">
+                    <Integer value="0"/>
+                </Property>
+                <Property name="Tool" type="App::PropertyLink" group="Draft" doc="The tool object is the wire, it&apos;s formed from 2 objects" attr="0" ro="0" hide="0" status="2097152">
+                    <Link value=""/>
+                </Property>
+                <Property name="Visibility" type="App::PropertyBool" status="648">
+                    <Bool value="false"/>
+                </Property>
+            </Properties>
+        </Object>
+        <Object name="Wire016">
+            <Properties Count="7" TransientCount="1">
+                <_Property name="_ElementMapVersion" type="App::PropertyString" status="234881024"/>
+                <Property name="ExpressionEngine" type="App::PropertyExpressionEngine" status="67108864">
+                    <ExpressionEngine count="0">
+                    </ExpressionEngine>
+                </Property>
+                <Property name="Label" type="App::PropertyString" status="134217728">
+                    <String value="Wire016"/>
+                </Property>
+                <Property name="Label2" type="App::PropertyString" status="67108992">
+                    <String value=""/>
+                </Property>
+                <Property name="Placement" type="App::PropertyPlacement" status="8388608">
+                    <PropertyPlacement Px="0.0000000000000000" Py="0.0000000000000000" Pz="0.0000000000000000" Q0="0.0000000000000000" Q1="0.0000000000000000" Q2="0.0000000000000000" Q3="1.0000000000000000" A="0.0000000000000000" Ox="0.0000000000000000" Oy="0.0000000000000000" Oz="1.0000000000000000"/>
+                </Property>
+                <Property name="Shape" type="Part::PropertyPartShape">
+                    <Part ElementMap="15.70200.5" file="Wire016.Shape.brp"/>
+                    <ElementMap/>
+                </Property>
+                <Property name="ShapeMaterial" type="Materials::PropertyMaterial">
+                    <PropertyMaterial uuid="7f9fd73b-50c9-41d8-b7b2-575a030c1eeb"/>
+                </Property>
+                <Property name="Visibility" type="App::PropertyBool" status="648">
+                    <Bool value="false"/>
+                </Property>
+            </Properties>
+        </Object>
+        <Object name="Wire017">
+            <Properties Count="7" TransientCount="1">
+                <_Property name="_ElementMapVersion" type="App::PropertyString" status="234881024"/>
+                <Property name="ExpressionEngine" type="App::PropertyExpressionEngine" status="67108864">
+                    <ExpressionEngine count="0">
+                    </ExpressionEngine>
+                </Property>
+                <Property name="Label" type="App::PropertyString" status="134217728">
+                    <String value="Wire017"/>
+                </Property>
+                <Property name="Label2" type="App::PropertyString" status="67108992">
+                    <String value=""/>
+                </Property>
+                <Property name="Placement" type="App::PropertyPlacement" status="8388608">
+                    <PropertyPlacement Px="0.0000000000000000" Py="0.0000000000000000" Pz="0.0000000000000000" Q0="0.0000000000000000" Q1="0.0000000000000000" Q2="0.0000000000000000" Q3="1.0000000000000000" A="0.0000000000000000" Ox="0.0000000000000000" Oy="0.0000000000000000" Oz="1.0000000000000000"/>
+                </Property>
+                <Property name="Shape" type="Part::PropertyPartShape">
+                    <Part ElementMap="15.70200.5" file="Wire017.Shape.brp"/>
+                    <ElementMap/>
+                </Property>
+                <Property name="ShapeMaterial" type="Materials::PropertyMaterial">
+                    <PropertyMaterial uuid="7f9fd73b-50c9-41d8-b7b2-575a030c1eeb"/>
+                </Property>
+                <Property name="Visibility" type="App::PropertyBool" status="648">
+                    <Bool value="false"/>
+                </Property>
+            </Properties>
+        </Object>
+    </ObjectData>
+</Document>

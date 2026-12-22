@@ -1,0 +1,26 @@
+BeginElementMap v1
+15 PostfixCount 2
+Edge
+Vertex
+
+MapCount 1
+
+ElementMap 1 15 2
+
+Edge
+
+ChildCount 2
+1 0 4 4038 0 ;:Hfc6,E 0
+1 4 2 4040 0 ;:Hfc8,E 0
+
+NameCount 0
+
+Vertex
+
+ChildCount 2
+1 0 4 4038 0 ;:Hfc6,V 0
+1 4 3 4040 0 ;:Hfc8,V 0
+
+NameCount 0
+
+EndMap

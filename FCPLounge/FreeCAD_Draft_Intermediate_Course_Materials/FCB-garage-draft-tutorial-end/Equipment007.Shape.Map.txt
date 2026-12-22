@@ -1,0 +1,40 @@
+BeginElementMap v1
+14 PostfixCount 2
+Edge
+Vertex
+
+MapCount 1
+
+ElementMap 1 14 2
+
+Edge
+
+ChildCount 9
+1 0 1 4030 0 ;:Hfc4,E;:Hfbe:8,E 0
+1 1 1 4030 0 ;:Hfba,E;:Hfbe:8,E 0
+1 2 1 4030 0 ;:Hfbb,E;:Hfbe:8,E 0
+1 3 1 4030 0 ;:Hfbc,E;:Hfbe:8,E 0
+1 4 1 4030 0 ;:Hfc0,E;:Hfbe:8,E 0
+1 5 3 4030 0 ;:Hfc1,E;:Hfbe:8,E 0
+1 8 6 4030 0 ;:Hfc2,E;:Hfbe:8,E 0
+1 14 1 4030 0 ;:Hfc3,E;:Hfbe:8,E 0
+1 15 1 4030 0 ;:Hfbd,E;:Hfbe:8,E 0
+
+NameCount 0
+
+Vertex
+
+ChildCount 9
+1 0 1 4030 0 ;:Hfc4,V;:Hfbe:8,V 0
+1 1 2 4030 0 ;:Hfba,V;:Hfbe:8,V 0
+1 3 2 4030 0 ;:Hfbb,V;:Hfbe:8,V 0
+1 5 1 4030 0 ;:Hfbc,V;:Hfbe:8,V 0
+1 6 2 4030 0 ;:Hfc0,V;:Hfbe:8,V 0
+1 8 4 4030 0 ;:Hfc1,V;:Hfbe:8,V 0
+1 12 6 4030 0 ;:Hfc2,V;:Hfbe:8,V 0
+1 18 2 4030 0 ;:Hfc3,V;:Hfbe:8,V 0
+1 20 2 4030 0 ;:Hfbd,V;:Hfbe:8,V 0
+
+NameCount 0
+
+EndMap
